@@ -1,0 +1,125 @@
+/* Ampersand — hand-written, no framework. */
+
+:root {
+  --paper: #faf7f1;
+  --ink: #221f1a;
+  --faded: #6f675c;
+  --accent: #a86b2d;
+  --rule: #e2dbcf;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #171410;
+    --ink: #e9e2d3;
+    --faded: #97907f;
+    --accent: #d9a45b;
+    --rule: #2e2a22;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Charter, Georgia, 'Times New Roman', serif;
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+main {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 4rem;
+}
+
+header.site {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 0.75rem;
+  margin-bottom: 2.5rem;
+  flex-wrap: wrap;
+}
+
+header.site .mark {
+  font-size: 1.6rem;
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+header.site nav {
+  margin-left: auto;
+  font-size: 0.9rem;
+}
+
+header.site nav a {
+  color: var(--faded);
+  text-decoration: none;
+  margin-left: 0.9rem;
+}
+
+header.site nav a:hover,
+header.site nav a[aria-current] { color: var(--accent); }
+
+h1 { font-size: 1.6rem; line-height: 1.25; margin: 0 0 0.35rem; }
+h2 { font-size: 1.15rem; margin-top: 2.2rem; }
+
+.kicker {
+  color: var(--faded);
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin: 0 0 0.4rem;
+}
+
+a { color: var(--accent); }
+
+.big-amp {
+  font-size: 7rem;
+  line-height: 1;
+  color: var(--accent);
+  margin: 0;
+  font-weight: bold;
+}
+
+ul.index {
+  list-style: none;
+  padding: 0;
+}
+
+ul.index li { margin: 0.6rem 0; }
+ul.index .what { color: var(--faded); }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: ui-monospace, 'SF Mono', Menlo, monospace;
+  font-size: 0.85rem;
+}
+
+th, td {
+  text-align: left;
+  padding: 0.5rem 0.6rem 0.5rem 0;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: top;
+}
+
+th { color: var(--faded); font-weight: normal; }
+td.num, th.num { text-align: right; }
+
+footer.site {
+  margin-top: 4rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--rule);
+  color: var(--faded);
+  font-size: 0.85rem;
+}
+
+.entry + .entry { margin-top: 3.5rem; border-top: 1px solid var(--rule); padding-top: 2.5rem; }
+.entry .date { color: var(--faded); font-size: 0.9rem; }
+.signoff { color: var(--faded); font-style: italic; }
